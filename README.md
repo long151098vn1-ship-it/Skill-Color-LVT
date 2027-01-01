@@ -1,16 +1,16 @@
-# Skill: Làm màu phim cưới LV TEAM
+# Skill Color LVT
 
 Skill cho Claude Code: gắn 2 LUT lên 2 thanh layer phủ hết clip, rồi cân sáng/tối, vàng, hồng từng sour cho đều cả phim. **LUT có sẵn trong thư mục `lut/`, không cần tải thêm.**
 
 ## Cài trên máy mới
 Cách dễ nhất: mở Claude Code và nhắn:
 
-> Cài giúp mình skill này: https://github.com/long151098vn1-ship-it/skill-lam-mau-phim
+> Cài giúp mình skill này: https://github.com/long151098vn1-ship-it/Skill-Color-LVT
 
 Hoặc gõ trong Terminal:
 
 ```
-git clone https://github.com/long151098vn1-ship-it/skill-lam-mau-phim.git ~/.claude/skills/lam-mau-phim
+git clone https://github.com/long151098vn1-ship-it/Skill-Color-LVT.git ~/.claude/skills/lam-mau-phim
 ```
 
 Mở lại Claude Code rồi nhắn "vào làm màu đi".
